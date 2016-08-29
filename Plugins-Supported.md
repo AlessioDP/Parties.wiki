@@ -1,0 +1,57 @@
+# Plugins Supported
+
+## List
+<b>PEX & GroupManager</b> - For group name placeholders<br>
+<b>DeluxeChat, EssentialsChat & PlaceholderAPI</b> - Chat placeholders<br>
+<b>GriefPrevention</b> - Adds claim command<br>
+<b>Vault</b> - Command price, prefix and suffix<br>
+<b>Dynmap</b> - Party home markers<br>
+
+<br>
+<br>
+## GriefPrevention
+You can grant some permission to your partymates with the command `/party claim`.<br>
+There are 3 different sub-commands: **build**/**container**/**access**.<br>
+You can remove a permission with `/party claim remove`.<br>
+<br>
+You can use this command **inside a claim** only if you are the owner/manager.<br>
+
+<br>
+<br>
+## DeluxeChat & PlaceholderAPI
+Parties have 7 tags:
+
+|Tag|Description|
+|---|---|
+|%parties_rank%|Party rank name|
+|%parties_rank_formatted%|Party rank name for chat|
+|%parties_party%|Party name|
+|%parties_desc%|Party description|
+|%parties_motd%|Party motd|
+|%parties_prefix%|Party prefix|
+|%parties_suffix%|Party suffix|
+|%parties_kills%|Party kills|
+
+<b>You can use PlaceholderAPI tags inside the Parties plugin!</b><br>
+
+<br>
+<br>
+## EssentialsChat
+Parties have 7 tags:
+
+|Tag|Description|
+|---|---|
+|{PARTIES_PARTY}|Party rank name|
+|{PARTIES_RANK}|Party rank name for chat|
+|{PARTIES_RANK_FORMATTED}|Party name|
+|{PARTIES_DESC}|Party description|
+|{PARTIES_MOTD}|Party motd|
+|{PARTIES_PREFIX}|Party prefix|
+|{PARTIES_SUFFIX}|Party suffix|
+|{PARTIES_KILLS}|Party kills|
+
+<br>
+<br>
+## Dynmap
+Setup dynmap settings via config.yml file.<br>
+You can choose which icon use to markup party homes, html of the marker, layer and default visibility.<br>
