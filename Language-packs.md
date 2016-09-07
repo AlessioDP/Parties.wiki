@@ -14,6 +14,6 @@ Before do that be sure you followed same formatting and colors of default messag
 ## Download packs
 |Language|Plugin Version|Server Version|Author|Download|
 |---|---|---|---|---|
-|<b>Italian</b>|1.5.18|~|AlessioDP|[Download via MEGA](https://mega.nz/#!EAZkiCJS!9qdpAgO5Qltayefpnovq8R5U3H2u1gfZmweziMIR_6U)|
+|<b>Italian</b>|1.6.3|~|AlessioDP|[Download via MEGA](https://mega.nz/#!JEhFnagB!o1djPgPRAzgUyetOxq9RZSIPL7ezhQQzpDyda6RCqEg)|
 |<b>Turkish</b>|1.5.18|MC 1.10 or +|Goiaingeruaren|[Download via MEGA](https://mega.nz/#!oAxQgDRL!GE4NFKCTA5MhsSArKeyiT0vFQXx353UK9gZmuMFR7Og)|
 |<b>Russian</b>|1.5.18|~|weimc.ru|[Download via MEGA](https://mega.nz/#!AcIy3BwA!uGBXIUknJjA1MczuAaPMEI-WBpB7aljd1Yr47OydbPc)|
