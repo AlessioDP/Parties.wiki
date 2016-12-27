@@ -28,14 +28,12 @@ This is the full list of available permissions:
 |parties.ignore|Command /party ignore|
 |parties.leave|Command /party leave|
 |parties.join|Command /party join|
-|parties.join.others|Command /party join in other parties|
 |parties.password|Command /party password|
 |parties.info|Command /party info|
 |parties.info.others|Command /party info on other parties|
 |parties.members|Command /party members|
 |parties.members.others|Command /party members on other parties|
 |parties.home|Command /party home|
-|parties.home.others|Command /party home on other homes|
 |parties.home.%TIME%|Command /party home with custom cooldown|
 |parties.sethome|Command /party sethome|
 |parties.desc|Command /party desc|
@@ -46,13 +44,15 @@ This is the full list of available permissions:
 |parties.prefix|Command /party prefix|
 |parties.suffix|Command /party suffix|
 |parties.kick|Command /party kick|
-|parties.kick.others|Command /party kick on other players|
 |parties.rank|Command /party rank|
-|parties.rank.others|Command /party rank on other players|
 |parties.claim|Command /party claim with GriefPrevention|
 
 | Admin Permission | Description |
 | --- | --- |
+|parties.home.others|Command /party home on other homes|
+|parties.join.others|Command /party join in other parties|
+|parties.rank.others|Command /party rank on other players|
+|parties.kick.others|Command /party kick on other players|
 |parties.admin.vaultbypass|Bypass vault party commands|
 |parties.admin.delete|Command /party delete|
 |parties.admin.delete.silent|Command /party delete silently|
