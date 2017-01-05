@@ -15,7 +15,7 @@ Before do that be sure you followed same formatting and colors of default messag
 |Language|Plugin Version|Server Version|Author|Download|
 |---|---|---|---|---|
 |<b>Italian</b>|1.7.0|~|AlessioDP|[Download via MEGA](https://mega.nz/#!FR5xgCLC!qGbq_cGPMQwx0xLiCHLF4lYNkNuO_K1MkqVuLGKQnzM)|
-|<b>German</b>|1.7.0|~|Sandukhan|[Download via MEGA](https://mega.nz/#!0Zg0GTwK!VjOqaREbuScb8Q77AtspK94ALq4gVS55Xo-OFCbWAUg)|
+|<b>German</b>|1.7.0|~|Sandukhan|[Download via MEGA](https://mega.nz/#!xVJUxIoL!NnuQc4yyxEesfaVICpm7Pt16u0j7tyYnBgbDOHpBwIQ)|
 |<b>Turkish</b>|1.5.18|MC 1.10 or +|Goiaingeruaren|[Download via MEGA](https://mega.nz/#!oAxQgDRL!GE4NFKCTA5MhsSArKeyiT0vFQXx353UK9gZmuMFR7Og)|
 |<b>Russian</b>|1.5.18|~|weimc.ru|[Download via MEGA](https://mega.nz/#!AcIy3BwA!uGBXIUknJjA1MczuAaPMEI-WBpB7aljd1Yr47OydbPc)|
 |<b>Spanish</b>|1.6.6|~|zuhir|[Download via MEGA](https://mega.nz/#!gdoFAAZI!UuqHCMMZs4ubopxsJ7F1hpbYhaV3dq0Bj4-_1ndDmCM)|
