@@ -3,10 +3,10 @@
 ## List
 <b>PEX & GroupManager</b> - For group name placeholders<br>
 <b>DeluxeChat, EssentialsChat & PlaceholderAPI</b> - Chat placeholders<br>
-<b>ProtocolLib</b> - Tablist support
+<b>ProtocolLib</b> - Tablist support<br>
 <b>GriefPrevention</b> - Adds claim command<br>
 <b>Vault</b> - Command price, prefix and suffix<br>
-<b>BanManager</b> - Ban handler
+<b>BanManager</b> - Ban handler<br>
 <b>Dynmap</b> - Party home markers<br>
 
 <br>
