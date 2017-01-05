@@ -15,7 +15,8 @@ Database automatically create a new copy of the table then insert all informatio
 <br>
 <br>
 ## Procedure to upgrade YAML
-><b>You can do it in a local server</b>
+><b>Require SQL server</b><br>
+You can do it in a local server.
 
 1. Clean install of Parties with the base version and database to convert
 2. Convert it into SQL (Active SQL database) with command `/party migrate sql`
