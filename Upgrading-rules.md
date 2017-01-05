@@ -9,6 +9,6 @@ Why that? Because with Parties 1.6 the database changed structure and it's not s
 ## Database MySQL
 You can do it following these upgrading rules:<br>
 Parties <b>1.4.X</b> ----> <b>Parties 1.5.X</b><br>
-Parties <b>1.5.X</b> ----> <b>Parties 1.6.X</b><br>
+Parties <b>1.5.X</b> ----> <b>Parties 1.6.X/1.7.X</b><br>
 <br>
 Database automatically create a new copy of the table then insert all information there.

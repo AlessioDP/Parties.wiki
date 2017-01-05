@@ -6,6 +6,7 @@
   * [Permissions](https://github.com/AlessioDP/Parties/wiki/Permissions)
   * [Configuration](https://github.com/AlessioDP/Parties/wiki/Configuration)
   * [Language packs](https://github.com/AlessioDP/Parties/wiki/Language-packs)
+* [Tips & Tricks](https://github.com/AlessioDP/Parties/wiki/Tips-&-Tricks)
 * [Upgrading rules](https://github.com/AlessioDP/Parties/wiki/Upgrading-rules)
 * [Plugins Supported](https://github.com/AlessioDP/Parties/wiki/Plugins-Supported)
 * Parties API

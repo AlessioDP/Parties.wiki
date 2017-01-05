@@ -28,6 +28,7 @@ This is the full list of available permissions:
 |parties.ignore|Command /party ignore|
 |parties.leave|Command /party leave|
 |parties.join|Command /party join|
+|parties.joindefault|Join into default party|
 |parties.password|Command /party password|
 |parties.info|Command /party info|
 |parties.info.others|Command /party info on other parties|
@@ -54,9 +55,11 @@ This is the full list of available permissions:
 |parties.rank.others|Command /party rank on other players|
 |parties.kick.others|Command /party kick on other players|
 |parties.admin.vaultbypass|Bypass vault party commands|
+|parties.admin.fixed|Command /party create <party> fixed|
 |parties.admin.delete|Command /party delete|
 |parties.admin.delete.silent|Command /party delete silently|
 |parties.admin.rename|Command /party rename|
+|parties.admin.joindefault.bypass|Bypass default join|
 |parties.admin.spy|Command /party spy|
 |parties.admin.reload|Command /party reload|
 |parties.admin.updates|Send message if available new version|
