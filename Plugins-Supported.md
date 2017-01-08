@@ -41,7 +41,7 @@ Parties have 7 tags:
 |%parties_prefix%|Party prefix|
 |%parties_suffix%|Party suffix|
 |%parties_kills%|Party kills|
-
+<b>If you use MvdW plugins you can use {placeholderapi_parties_TAG}</b>
 <b>You can use PlaceholderAPI tags inside the Parties plugin!</b><br>
 
 <br>
