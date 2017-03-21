@@ -1,5 +1,4 @@
 # Getting started - How install
-<br>
 
 ## Requirements
 * Tested on Bukkit/Spigot 1.8+
