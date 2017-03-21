@@ -15,12 +15,16 @@
   * [API Examples](https://github.com/AlessioDP/Parties/wiki/API-Examples)
 
 <br>
+
 ## License
+
 Licensed as GNU AFFERRO GENERAL PUBLIC LICENSE v3.<br>
 You can read the license [here](https://github.com/AlessioDP/Parties/blob/master/LICENSE.md).<br>
 If you want improve this plugin you can do pull request.<br>
+
 <br>
 <br>
+
 ## Donations
 You can support me with a PayPal donation :)<br>
 [![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=ZXPCQDVS72E8E)
