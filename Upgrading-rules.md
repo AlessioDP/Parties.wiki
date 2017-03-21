@@ -1,3 +1,4 @@
+# Upgrading rules
 If you upgrade your Parties version, for example: 1.5 > 1.6, you can encounter some database problems.
 <br>
 ## Database YAML
