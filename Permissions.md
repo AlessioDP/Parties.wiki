@@ -13,8 +13,8 @@ You can use a simple permission for the users:<br>
 
 For admins you can give all permissions with:<br>
 `parties.admin.*`
-
 <br>
+
 ## Full Permissions
 This is the full list of available permissions:
 
