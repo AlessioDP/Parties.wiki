@@ -18,15 +18,14 @@ public void onEnable() {
     }
 }
 ````
+<br>
 
-<br>
-<br>
 ## Parties API class
 PartiesAPI contains some methods who can helps you to interact with Parties.<br>
 **Full list in [this abstract class](https://github.com/AlessioDP/Parties/blob/master/src/main/java/com/alessiodp/parties/utils/api/Api.java)**.<br>
 Code example above.<br>
 <br>
-<br>
+
 ## Without API class
 You can have a completely access to my plugin with `Parties.getInstance()`.<br>
 ````java
@@ -37,5 +36,5 @@ public void yourMethod() {
 ````
 Thanks to this you have unlimited access to my plugin, be sure you are following the right source!
 <br>
-<br>
-## [Some example here!](https://github.com/AlessioDP/Parties/wiki/API-Examples)
+
+## [Some examples here!](https://github.com/AlessioDP/Parties/wiki/API-Examples)
