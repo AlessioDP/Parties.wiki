@@ -8,26 +8,23 @@
 <b>Vault</b> - Command price, prefix and suffix<br>
 <b>BanManager</b> - Ban handler<br>
 <b>Dynmap</b> - Party home markers<br>
+<br>
 
-<br>
-<br>
 ## ProtocolLib
 Parties hook into ProtocolLib to edit tablist packets.<br>
-You can edit header & footer with some cool placeholder, 4 different configuration (header/footer, in-party/out-party).<br>
+You can edit header & footer with some cool placeholder, 4 different configuration (header/footer, in-party/out-party).
 If enabled you can edit teammates (or not) names in tablist.<br>
 Supported version <b>4.0 or +</b>.<br>
+<br>
 
-<br>
-<br>
 ## GriefPrevention
 You can grant some permission to your partymates with the command `/party claim`.<br>
 There are 3 different sub-commands: **build**/**container**/**access**.<br>
 You can remove a permission with `/party claim remove`.<br>
-<br>
-You can use this command **inside a claim** only if you are the owner/manager.<br>
 
+You can use this command **inside a claim** only if you are the owner/manager.<br>
 <br>
-<br>
+
 ## DeluxeChat & PlaceholderAPI
 Parties have 7 tags:
 
@@ -43,9 +40,8 @@ Parties have 7 tags:
 |%parties_kills%|Party kills|
 <b>If you use MvdW plugins you can use {placeholderapi_parties_TAG}</b><br>
 <b>You can use PlaceholderAPI tags inside the Parties plugin!</b><br>
+<br>
 
-<br>
-<br>
 ## EssentialsChat
 Parties have 7 tags:
 
@@ -59,9 +55,8 @@ Parties have 7 tags:
 |{PARTIES_PREFIX}|Party prefix|
 |{PARTIES_SUFFIX}|Party suffix|
 |{PARTIES_KILLS}|Party kills|
+<br>
 
-<br>
-<br>
 ## Dynmap
 Setup dynmap settings via config.yml file.<br>
 You can choose which icon use to markup party homes, html of the marker, layer and default visibility.<br>
