@@ -13,15 +13,12 @@
 * Parties API
   * [API](https://github.com/AlessioDP/Parties/wiki/API)
   * [API Examples](https://github.com/AlessioDP/Parties/wiki/API-Examples)
-
 <br>
 
 ## License
-
 Licensed as GNU AFFERRO GENERAL PUBLIC LICENSE v3.<br>
 You can read the license [here](https://github.com/AlessioDP/Parties/blob/master/LICENSE.md).<br>
 If you want improve this plugin you can do pull request.<br>
-
 <br>
 <br>
 
