@@ -24,9 +24,8 @@ public void yourMethod() {
     ArrayList<Player> = api.getPartyOnlinePlayers("partyName");
 }
 ````
+<br>
 
-<br>
-<br>
 ## Without api, manually
 Get a list of the parties online:
 ````java
