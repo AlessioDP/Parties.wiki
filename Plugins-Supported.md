@@ -65,4 +65,5 @@ Setup dynmap settings via config.yml file.<br>
 You can choose which icon use to markup party homes, html of the marker, layer and default visibility.<br>
 
 ## SkillAPI
-You can edit ExpSource via [config.yml].(https://github.com/AlessioDP/Parties/blob/master/src/main/resources/config.yml#L302).
+You can edit ExpSource via [config.yml](https://github.com/AlessioDP/Parties/blob/master/src/main/resources/config.yml#L302).
+
