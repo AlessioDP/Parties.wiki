@@ -13,7 +13,9 @@
 ## ProtocolLib
 Parties hook into ProtocolLib to edit tablist packets.<br>
 You can edit header & footer with some cool placeholder, 4 different configuration (header/footer, in-party/out-party).
-If enabled you can edit teammates (or not) names in tablist.<br>
+
+If enabled you can edit teammates (or not) names in tablist.
+
 Supported version <b>4.0 or +</b>.<br>
 <br>
 
