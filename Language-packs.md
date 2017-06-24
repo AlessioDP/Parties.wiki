@@ -18,5 +18,4 @@ Before do that be sure you followed same formatting and colors of default messag
 |<b>German</b>|1.7.0|~|Sandukhan|[Download via MEGA](https://mega.nz/#!RRJjRSRI!1dmDxCMAdVVRfMRvVMLSJYhy3eeMeJ2cNWEHo7RRWJI)|
 |<b>Turkish</b>|1.5.18|MC 1.10 or +|Goiaingeruaren|[Download via MEGA](https://mega.nz/#!oAxQgDRL!GE4NFKCTA5MhsSArKeyiT0vFQXx353UK9gZmuMFR7Og)|
 |<b>Russian</b>|1.5.18|~|weimc.ru|[Download via MEGA](https://mega.nz/#!AcIy3BwA!uGBXIUknJjA1MczuAaPMEI-WBpB7aljd1Yr47OydbPc)|
-|<b>Spanish</b>|1.7.6|~|Ant4rez|[Download via MEGA](https://mega.nz/#!NcxhnbaQ!LAf6kpQnLjENJudh05eKvu7rzFnaNIqjwkkZ-tcIwlQ
-)|
+|<b>Spanish</b>|1.7.6|~|Ant4rez|[Download via MEGA](https://mega.nz/#!NcxhnbaQ!LAf6kpQnLjENJudh05eKvu7rzFnaNIqjwkkZ-tcIwlQ)|
