@@ -1,25 +1,39 @@
-# Getting started - Configuration
+Parties configuration is based on 3 files, they are created at the start:
+* config.yml - Configuration file with every Parties option
+* messages.yml - Configuration file for every message that Parties sends
+* data.yml - If the database is set on `FILE`, this will be the data file
 
-## Resources
-When you start Parties, a configuration and messages file will be created.<br>
-The configuration is divided into 3 files:
-* config.yml
-* messages.yml
-* data.yml
+**Parties support SQL database too!**
+
 <br>
 
-## Config.yml
-Config.yml contains all configuration of the plugin.<br>
-It's provided of comments to help the user to create a good configuration, a list of available tags or an explanation about options.<br>
-[Latest configuration file here](https://github.com/AlessioDP/Parties/blob/master/src/main/resources/config.yml).<br>
+## Configuration file
+`config.yml` is the file that you need to edit to disable/enable Parties features.
+
+There are a lot of comments to help you to make a good configuration. You can find a list of available tags and the relative explanation of every option.
+
+You can find the [latest configuration file here](../blob/master/src/main/resources/config.yml).
+
 <br>
 
-## Messages.yml
-Messages.yml contains all messages of the plugin, every message is configurable here.<br>
-It's grouped for commands or specific situation.<br>
-[Latest messages file here](https://github.com/AlessioDP/Parties/blob/master/src/main/resources/messages.yml).<br>
+## Messages file
+`messages.yml` is the file that you need to edit Parties messages, every message is configurable!
+
+Messages are grouped for each commands, or feature.
+
+You can find the [latest messages file here](../blob/master/src/main/resources/messages.yml).
+
 <br>
 
-## Data.yml
-Data.yml is the YAML Database. You can edit database settings in config.yml.<br>
-It is divided into 3 groups: spies, players, parties.
+## Data file
+`data.yml` is the YAML database of Parties, if you are using the database based on file, it will be created. You will be able to edit every value of this database, just be careful to do not break it!
+
+This database is divided into 3 categories: `spies`, `players`, `parties`.
+
+<br>
+<br>
+
+## SQL database
+This database is used if you enable the database based on `SQL`.
+
+The database is based on 3 tables with the [relative structure](SQL-Structures): `spies`, `players`, `parties`.

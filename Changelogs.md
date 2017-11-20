@@ -1,0 +1,164 @@
+## Quick Navigation
+* <a href="#20"><b>2.0</b></a>
+    * <a href="#200"><b>2.0.0</b></a>
+* <a href="#17"><b>1.7.X</b></a>
+
+<br>
+
+***
+
+## 2.0
+### 2.0.0
+* **New API for developers!**
+    * Removed old methods
+    * New methods
+    * Added support for events handling
+* **New kick system**
+    * Now you can kick unknown players
+    * You can choose who kick when there are homonyms
+    * Display last login date, last name used on the server or the new MC username
+* **New SQL system**
+    * Better performance
+    * A correct approach to the database
+    * Implemented a system to easily update the database (same for the normal database)
+* Added a new command: teleport
+    * Teleport your partymates to you
+    * New Permission: `parties.teleport`
+* Added tab support
+    * Now you can tab to write party commands
+    * Permission based
+* Added cooldown to chat
+    * Set a cooldown to send a party message
+    * Rank bypass allowed
+* Added login & logout notifications
+* Added a permission to bypass rank restrictions:
+    * New permission: `parties.admin.rankbypass`
+    * **Now you can edit other parties (like fixed ones)**
+* Added an option to speak colored into the party chat
+* Removed PEX & GroupManager support
+    * LuckPerms is better ;)
+    * Useless to handle, you can get the same placeholders via PlaceholderAPI
+    * Use: `%vault_rank%` instead of `%group%`
+* Removed DeluxeChat support
+    * Useless because Parties already hook into PlaceholderAPI
+* Improved player handler system
+    * Greatly improved performances
+    * Unload players and parties upon leave
+* Improved log system
+    * Better console integration
+    * Better SQL support
+    * New option to print messages on the console
+* Improved rename command
+    * Now the leader can rename his party (party rank based)
+    * Admins can still use rename command for other parties
+    * Greatly improved performance
+* Improved none database
+    * Reworked, everything should works now
+* Improved spy system
+    * Improved performance
+    * Fixed colors bug
+    * Spy messages doesn't appear anymore into the console (printing 2 times the same thing)
+    * New format
+* Improved addons handler
+    * Now you can see if Parties fails to hook into a plugin
+* Improved vault integration (removed Vault chat)
+    * Removed Vault chat integration, you can use PlaceholderAPI placeholders
+    * Now you can correctly use every placeholder of Vault (thanks to PlaceholderAPI)
+    * Improved price system
+    * New commands supported: join, teleport, claim
+* Improved list command
+    * Improved performance
+    * Now it loads offline parties
+    * You can see every party that exists
+* Improved password system
+    * You can't see anymore the password through the console
+    * Commands join and password are hidden
+* Improved updater system
+    * It starts when the server finishes to load (better performance, no impact to the server boot time)
+    * Now it works with strange versions (developments builds)
+    * Doesn't alert anymore when it finds an older version
+* Improved bStats statistics
+    * Added new charts: exp, vault, tag, api
+* Improved censor system
+* Improved help page system
+* Improved GriefPrevention support
+* Improved `config.yml` and `messages.yml`
+* Improved Parties code, tons of code cleanup
+* Fixed option to change database file name
+* Fixed player cannot damage himself due to friendly fire
+* Fixed Dynmap errors if it isn't hooked
+* Fixed command reload that doesn't reload ranks
+
+<br>
+
+***
+
+## 1.7
+### 1.7.6
+* Fixed error with distance of exp system<br>
+* Fixed error with MythicMobs handler
+### 1.7.5
+* Improved SkillAPI support
+    * Now get exp from MythicMob if enabled
+* **Fixed rename command bugged**
+### 1.7.4
+* **Improved EXP system**
+    * New option to split experience
+    * Improved exp split
+* **New statistic system**
+    * Deprecated old MCStats
+    * Added new bStats (thanks to BtoBastian)
+* Fixed colors with party and rank placeholders
+* Fixed ProtocolLib error
+* Improved startup messages
+### 1.7.3
+* Added **SkillApi support**
+    * Earn exp with your party!
+    * Editable exp-source
+* Improved **exp system**
+    * Works with SkillAPI
+    * Moved from config.yml line 38 to 395
+* **Party name editable placeholder**
+    * Now you can edit your %parties_party% placeholder (config.yml line 97)
+* Improved ProtocolLib support
+    * Default to false
+    * Fixed some errors
+* Fixed prefix/suffix error (Received string length longer than maximum allowed)
+* Fixed Updater error
+* **Updated wiki**
+### 1.7.2
+* Fixed load error if ProtocolLib doesn't exist
+### 1.7.1
+* Improved messages
+    * Fixed grammar errors
+    * Thanks to Somegras
+### 1.7.0
+* **Added ProtocolLib (4.0+) support**
+    * Color your tablist!
+    * Edit header and footer of your tablist
+* **Added option to create permanent parties**
+    * Option called "fixed"
+    * Usage: /party create <party> fixed
+    * Added in help page
+    * New permission: parties.admin.fixed
+* **Added option to set as default a party**
+    * New permission: parties.joindefault
+    * New admin permission: parties.admin.joindefault.bypass
+* Added option to automatic leave party when /party join is used
+* Added prefix and suffix placeholders
+* Improved log system
+    * Improved log messages
+    * New debug messages
+    * New placeholder: %position% (Used to report bugs)
+* Improved kick
+    * New messages on kick players in other parties
+    * Fixed wrong messages
+* Improved database system
+    * A lot of code cleaning
+    * Greatly improved sql system
+* Improved configuration notes
+* Fixed problem to load homes with SQL
+* Fixed wrong package in pom.xml
+* **Fixed migration command**
+    * Fixed wrong password migration
+    * Fixed migration to sql

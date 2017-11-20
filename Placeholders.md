@@ -1,0 +1,30 @@
+Parties use own and PlaceholderAPI placeholders. These are divided into 2 categories: inside and outside Parties.
+
+<br>
+
+## Inside Parties
+Inside Parties configurations, placeholders are called 'tags'. They are explained at the start of the `config.yml` and `messages.yml`.
+
+Every time there is a special tag, there is an explanation too, just scroll your configuration file to catch up every tag 😉. 
+
+<br>
+
+:warning: **Important:** You can use PlaceholderAPI placeholders inside Parties! Just remember that Parties tags are considered first. 
+
+<br>
+
+## Outside Parties
+Outside Parties you can use PlaceholderAPI to use them wherever you want! Parties supports EssentialsChat too.
+
+|PlaceholderAPI|EssentialsChat|Description|
+|---|---|---|
+|%parties_party%|{PARTIES_PARTY}|Party name|
+|%parties_desc%|{PARTIES_DESC}|Party description|
+|%parties_motd%|{PARTIES_MOTD}|Party MOTD|
+|%parties_prefix%|{PARTIES_PREFIX}|Party prefix|
+|%parties_suffix%|{PARTIES_SUFFIX}|Party suffix|
+|%parties_kills%|{PARTIES_KILLS}|Party kills counter|
+|%parties_rank%|{PARTIES_RANK}|Rank name of the player|
+|%parties_rank_formatted%|{PARTIES_RANK_FORMATTED}|Rank name of the player, formatted|
+
+:warning: If you are using **MvdW PlaceholderAPI**, you need to use `{placeholderapi_parties_TAG}`.

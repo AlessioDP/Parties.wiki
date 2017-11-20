@@ -1,66 +1,113 @@
-# Getting started - Permissions
+### Quick navigation
+* <a href="#default">Default</a>
+* <a href="#general">General</a>
+* <a href="#full-permissions">Full permissions</a>
+* <a href="#rank-based-permissions">Rank based permissions</a>
+
+<br>
 
 ## Default
-All commands are by default for ops.<br>
-You can give specific permissions to certain groups/players.<br>
-<br>
-Removing a permissions will remove the command, so you can easily remove useless commands!<br>
+Every permission are for **operators by default**. If a player doesn't have the permission for that command, he cannot use it (help page doesn't show commands that the player doesn't have the permission to use).
+
+**So, removing a permission will remove that command/feature, this is a way to remove/disable Parties features.**
+
 <br>
 
-## Grouped Permissions
-You can use a simple permission for the users:<br>
-`parties.user.*`
+## General
+Permissions are grouped by default into 2 groups:
+* User commands are granted with the permission `parties.user.*`
+* Admin commands are granted with the permission `parties.admin.*`
 
-For admins you can give all permissions with:<br>
-`parties.admin.*`
 <br>
 
 ## Full Permissions
-This is the full list of available permissions:
+Every permission is listed below:
 
-| User Permission | Description |
+| User permission | Description |
 | --- | --- |
-|parties.sendmessage|Can send messages in party|
-|parties.help|Command /party or /party help|
-|parties.create|Command /party create|
-|parties.accept|Command /party accept|
-|parties.deny|Command /party deny|
-|parties.ignore|Command /party ignore|
-|parties.leave|Command /party leave|
-|parties.join|Command /party join|
-|parties.joindefault|Join into default party|
-|parties.password|Command /party password|
-|parties.info|Command /party info|
-|parties.info.others|Command /party info on other parties|
-|parties.members|Command /party members|
-|parties.members.others|Command /party members on other parties|
-|parties.home|Command /party home|
-|parties.home.%TIME%|Command /party home with custom cooldown|
-|parties.sethome|Command /party sethome|
-|parties.desc|Command /party desc|
-|parties.motd|Command /party motd|
-|parties.chat|	Command /party chat|
-|parties.list|Command /party list|
-|parties.invite|Command /party invite|
-|parties.prefix|Command /party prefix|
-|parties.suffix|Command /party suffix|
-|parties.kick|Command /party kick|
-|parties.rank|Command /party rank|
-|parties.claim|Command /party claim with GriefPrevention|
+|parties.sendmessage|Send party messages|
+|parties.help|Use the command /party or /party help|
+|parties.create|Use the command /party create|
+|parties.accept|Use the command /party accept|
+|parties.deny|Use the command /party deny|
+|parties.ignore|Use the command /party ignore|
+|parties.leave|Use the command /party leave|
+|parties.join|Use the command /party join|
+|parties.joindefault|Join into the default party|
+|parties.password|Use the command /party password|
+|parties.info|Use the command /party info|
+|parties.info.others|Use the command /party info on other parties|
+|parties.members|Use the command /party members|
+|parties.members.others|Use the command /party members on other parties|
+|parties.invite|Use the command /party invite|
+|parties.chat|Use the command /party chat|
+|parties.list|Use the command /party list|
+|parties.home|Use the command /party home|
+|parties.home.%TIME%|Use the command /party home with a custom cooldown|
+|parties.sethome|Use the command /party sethome|
+|parties.teleport|Use the command /party teleport|
+|parties.desc|Use the command /party desc|
+|parties.motd|Use the command /party motd|
+|parties.prefix|Use the command /party prefix|
+|parties.suffix|Use the command /party suffix|
+|parties.rename|Use the command /party rename|
+|parties.kick|Use the command /party kick|
+|parties.rank|Use the command /party rank|
+|parties.claim|Use the command /party claim with GriefPrevention|
 
-| Admin Permission | Description |
+| Admin permission | Description |
 | --- | --- |
-|parties.home.others|Command /party home on other homes|
-|parties.join.others|Command /party join in other parties|
-|parties.rank.others|Command /party rank on other players|
-|parties.kick.others|Command /party kick on other players|
+|parties.rename.others|Use the command /party home on other homes|
+|parties.rank.others|Use the command /party rank on other players|
+|parties.home.others|Use the command /party home on other homes|
+|parties.join.others|Use the command /party join in other parties|
+|parties.kick.others|Use the command /party kick on other players|
 |parties.admin.vaultbypass|Bypass vault party commands|
-|parties.admin.fixed|Command /party create <party> fixed|
-|parties.admin.delete|Command /party delete|
-|parties.admin.delete.silent|Command /party delete silently|
-|parties.admin.rename|Command /party rename|
-|parties.admin.joindefault.bypass|Bypass default join|
-|parties.admin.spy|Command /party spy|
-|parties.admin.reload|Command /party reload|
-|parties.admin.updates|Send message if available new version|
-|parties.admin.migrate|Command /party migrate|
+|parties.admin.rankbypass|Bypass rank restrictions|
+|parties.admin.fixed|Use the command /party create <party> fixed|
+|parties.admin.delete|Use the command /party delete|
+|parties.admin.delete.silent|Use the command /party delete silently|
+|parties.admin.joindefault.bypass|Bypass the default join|
+|parties.admin.spy|Use the command /party spy|
+|parties.admin.reload|Use the command /party reload|
+|parties.admin.updates|Send message if a new version is available|
+|parties.admin.migrate|Use the command /party migrate|
+
+<br>
+
+## Rank based Permissions
+These permissions are used with the party ranks (see config.yml, ranks section). With these permissions, for example, you can let invite players by moderators, just give them the right permission.
+
+You can **negate** these permissions by inserting `-` before.
+
+| Party basic permission | Description |
+| --- | --- |
+|party.sendmessage|Able to send messages|
+|party.home|Able to do /party home|
+|party.desc|Able to do /party desc|
+|party.motd|Able to do /party motd|
+|party.invite|Able to do /party invite|
+|party.kick|Able to do /party kick|
+|party.claim|Able to do /party claim|
+
+| Party edit permission | Description |
+| --- | --- |
+|party.edit.home|Able to edit the party home|
+|party.edit.desc|Able to edit the party description|
+|party.edit.motd|Able to edit the party motd|
+|party.edit.prefix|Able to edit the party prefix|
+|party.edit.suffix|Able to edit the party suffix|
+|party.edit.password|Able to edit the party password|
+
+| Party admin permission | Description |
+| --- | --- |
+|party.admin.rename|Able to do /party rename|
+|party.admin.rank|Able to do /party rank|
+|party.admin.teleport|Able to do /party teleport|
+
+
+| Party not-commands permission | Description |
+| --- | --- |
+|party.warnondamage|Receive a message when there are a friendly fire attack|
+|party.autocommand|Enable autocommand feature|
+|party.bypasscooldown|Bypass chat and teleport cooldowns|
