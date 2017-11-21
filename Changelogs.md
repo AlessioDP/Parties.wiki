@@ -1,5 +1,6 @@
 ## Quick Navigation
 * <a href="#20"><b>2.0</b></a>
+    * <a href="#201"><b>2.0.1</b></a>
     * <a href="#200"><b>2.0.0</b></a>
 * <a href="#17"><b>1.7.X</b></a>
 
@@ -8,6 +9,15 @@
 ***
 
 ## 2.0
+### 2.0.1
+* Improved updater system
+    * Checks for updates every 24 hours
+* Fixed accept command
+* Fixed key size on SQL database
+    * Now you can set the size of varchars
+    * Same for the log table
+* Fixed messages printed two times
+
 ### 2.0.0
 * **New API for developers!**
     * Removed old methods
