@@ -1,5 +1,5 @@
 Parties is currently supporting these plugins:
-* [**BanManager**](#banmanager) - Remove players/parties on ban
+* [**BanManager**](#banmanager) - Remove players/parties on ban, block party chat if a player is muted
 * [**Dynmap**](#dynmap) - Party home markers
 * [**GriefPrevention**](#griefprevention) - Command claim, adds/removes claims to the entire party
 * [**PlaceholderAPI & EssentialsChat**](#placeholderapi--essentialschat) - Chat placeholders
