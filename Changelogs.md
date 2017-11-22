@@ -1,5 +1,6 @@
 ## Quick Navigation
 * <a href="#20"><b>2.0</b></a>
+    * <a href="#202"><b>2.0.2</b></a>
     * <a href="#201"><b>2.0.1</b></a>
     * <a href="#200"><b>2.0.0</b></a>
 * <a href="#17"><b>1.7.X</b></a>
@@ -9,6 +10,13 @@
 ***
 
 ## 2.0
+### 2.0.2
+* Fixed spy system
+    * Correctly formatted
+    * Data save on file fixed
+* Fixed kick command
+    * Now you can kick an offline player
+
 ### 2.0.1
 * Improved updater system
     * Checks for updates every 24 hours
