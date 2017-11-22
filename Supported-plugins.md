@@ -11,6 +11,7 @@ Parties is currently supporting these plugins:
 
 ## BanManager
 If the option is enabled, Parties will hook into BM when there is a ban, so it will delete the player data.
+If a player is muted, he can't speak in party chat.
 
 <br>
 
