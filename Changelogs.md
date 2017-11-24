@@ -10,6 +10,10 @@
 ***
 
 ## 2.0
+### 2.0.3
+* Fixed API
+    * Method: createParty
+
 ### 2.0.2
 * Fixed spy system
     * Correctly formatted
