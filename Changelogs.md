@@ -1,5 +1,6 @@
 ## Quick Navigation
 * <a href="#20"><b>2.0</b></a>
+    * <a href="#204"><b>2.0.4</b></a>
     * <a href="#203"><b>2.0.3</b></a>
     * <a href="#202"><b>2.0.2</b></a>
     * <a href="#201"><b>2.0.1</b></a>
@@ -11,6 +12,10 @@
 ***
 
 ## 2.0
+### 2.0.4
+* Fixed EssentialsChat placeholders colors
+* Debug: improved database debug calls
+
 ### 2.0.3
 * Fixed API
     * Method: createParty
