@@ -1,11 +1,31 @@
 ## Quick Navigation
-* <a href="#20"><b>2.0</b></a>
-    * <a href="#204"><b>2.0.4</b></a>
-    * <a href="#203"><b>2.0.3</b></a>
-    * <a href="#202"><b>2.0.2</b></a>
-    * <a href="#201"><b>2.0.1</b></a>
-    * <a href="#200"><b>2.0.0</b></a>
+* <a href="#21"><b>2.1.X</b></a>
+    * <a href="#210"><b>2.1.0</b></a>
+* <a href="#20"><b>2.0.X</b></a>
 * <a href="#17"><b>1.7.X</b></a>
+
+<br>
+
+***
+
+## 2.1
+### 2.1.0
+* **New storage system**
+    * Incoming supports for new storage types
+    * Currently supports: YAML and MySQL
+    * Improved MySQL, supports connection pool
+    * Same storage for log and database
+    * Completely customizable
+* Added color system
+    * New command: /party color
+    * Now you can set a color for your party
+    * Disabled by default
+    * 3 new placeholders
+    * Completely customizable
+* Added a general sub-command: remove
+* Improved list messages
+* Improved PlaceholderAPI system
+* Fixed exp system giving SkillAPI exp even if disabled
 
 <br>
 
