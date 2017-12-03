@@ -48,6 +48,7 @@ Every permission is listed below:
 |parties.teleport|Use the command /party teleport|
 |parties.desc|Use the command /party desc|
 |parties.motd|Use the command /party motd|
+|parties.color|Use the command /party color|
 |parties.prefix|Use the command /party prefix|
 |parties.suffix|Use the command /party suffix|
 |parties.rename|Use the command /party rename|
@@ -95,6 +96,7 @@ You can **negate** these permissions by inserting `-` before.
 |party.edit.home|Able to edit the party home|
 |party.edit.desc|Able to edit the party description|
 |party.edit.motd|Able to edit the party motd|
+|party.edit.color|Able to edit the party color|
 |party.edit.prefix|Able to edit the party prefix|
 |party.edit.suffix|Able to edit the party suffix|
 |party.edit.password|Able to edit the party password|
