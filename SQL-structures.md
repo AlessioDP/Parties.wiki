@@ -45,6 +45,7 @@ CREATE TABLE %tableName%
     motd VARCHAR(255) DEFAULT '',
     prefix VARCHAR(255) DEFAULT '',
     suffix VARCHAR(255) DEFAULT '',
+    color VARCHAR(255) DEFAULT '',
     kills INT DEFAULT 0,
     password VARCHAR(255) DEFAULT '',
     home VARCHAR(255) DEFAULT '',
