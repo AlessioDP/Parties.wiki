@@ -21,6 +21,9 @@ Outside Parties you can use PlaceholderAPI to use them wherever you want! Partie
 |%parties_party%|{PARTIES_PARTY}|Party name|
 |%parties_desc%|{PARTIES_DESC}|Party description|
 |%parties_motd%|{PARTIES_MOTD}|Party MOTD|
+|%parties_color_name%|{PARTIES_COLOR_NAME}|Party color name|
+|%parties_color_command%|{PARTIES_COLOR_COMMAND}|Party color command|
+|%parties_color_code%|{PARTIES_COLOR_CODE}|Party color code|
 |%parties_prefix%|{PARTIES_PREFIX}|Party prefix|
 |%parties_suffix%|{PARTIES_SUFFIX}|Party suffix|
 |%parties_kills%|{PARTIES_KILLS}|Party kills counter|
