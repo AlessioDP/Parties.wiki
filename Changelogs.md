@@ -1,5 +1,6 @@
 ## Quick Navigation
 * <a href="#21"><b>2.1.X</b></a>
+    * <a href="#211"><b>2.1.1</b></a>
     * <a href="#210"><b>2.1.0</b></a>
 * <a href="#20"><b>2.0.X</b></a>
 * <a href="#17"><b>1.7.X</b></a>
@@ -9,6 +10,10 @@
 ***
 
 ## 2.1
+### 2.1.1
+* Fixed help page
+    * Added color command
+
 ### 2.1.0
 * **New storage system**
     * Incoming supports for new storage types
