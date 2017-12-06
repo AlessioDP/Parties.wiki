@@ -16,6 +16,8 @@ Every time there is a special tag, there is an explanation too, just scroll your
 ## Outside Parties
 Outside Parties you can use PlaceholderAPI to use them wherever you want! Parties supports EssentialsChat too.
 
+**You can configure every placeholder from the `config.yml`.**
+
 |PlaceholderAPI|EssentialsChat|Description|
 |---|---|---|
 |%parties_party%|{PARTIES_PARTY}|Party name|
@@ -27,7 +29,7 @@ Outside Parties you can use PlaceholderAPI to use them wherever you want! Partie
 |%parties_prefix%|{PARTIES_PREFIX}|Party prefix|
 |%parties_suffix%|{PARTIES_SUFFIX}|Party suffix|
 |%parties_kills%|{PARTIES_KILLS}|Party kills counter|
-|%parties_rank%|{PARTIES_RANK}|Rank name of the player|
-|%parties_rank_formatted%|{PARTIES_RANK_FORMATTED}|Rank name of the player, formatted|
+|%parties_rank_name%|{PARTIES_RANK_NAME}|Rank name of the player|
+|%parties_rank_chat%|{PARTIES_RANK_CHAT}|Rank name of the player, formatted|
 
 :warning: If you are using **MvdW PlaceholderAPI**, you need to use `{placeholderapi_parties_TAG}`.
