@@ -11,7 +11,7 @@ Since old versions of Parties there is a problem with upgrade an old database YA
 :warning: Follow this order to upgrade your Parties version! :warning:
 * 1.4 >>> 1.5 (Only MySQL*)
 * 1.5 >>> 1.6/1.7 (Only MySQL*)
-* 1.7 >>> 2.0 (YAML and MySQL)
+* 1.7 >>> 2.0/Currently (YAML and MySQL)
 
 You need to follow this order by choosing your database type.
 
