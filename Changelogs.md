@@ -1,5 +1,6 @@
 ## Quick Navigation
 * <a href="#21"><b>2.1.X</b></a>
+    * <a href="#212"><b>2.1.2</b></a>
     * <a href="#211"><b>2.1.1</b></a>
     * <a href="#210"><b>2.1.0</b></a>
 * <a href="#20"><b>2.0.X</b></a>
@@ -10,6 +11,24 @@
 ***
 
 ## 2.1
+### 2.1.2
+* **New APIs**
+    * Added getColor, setColor & getColorList
+* Improved color system
+    * Added dynamic color support
+    * Now you can add a specific color if your party reaches X members/kills
+* **Improved placeholder system**
+    * Removed `%rank%`
+    * Added `%rank_name%` & `%rank_chat%`
+    * Every placeholder is now configurable via `config.yml`
+* Improved list command
+    * Added limit parties option
+    * Added option to enable/disable list command
+* Improved configuration system
+* Improved rank system
+* Fixed color save on YAML database
+* Fixed kills placeholder (`%kills` >>> `%kills%`)
+
 ### 2.1.1
 * Fixed help page
     * Added color command
@@ -22,7 +41,7 @@
     * Same storage for log and database
     * Completely customizable
 * Added color system
-    * New command: /party color
+    * New command: `/party color`
     * Now you can set a color for your party
     * Disabled by default
     * 3 new placeholders
