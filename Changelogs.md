@@ -1,5 +1,6 @@
 ## Quick Navigation
 * <a href="#21"><b>2.1.X</b></a>
+    * <a href="#213"><b>2.1.3</b></a>
     * <a href="#212"><b>2.1.2</b></a>
     * <a href="#211"><b>2.1.1</b></a>
     * <a href="#210"><b>2.1.0</b></a>
@@ -11,6 +12,9 @@
 ***
 
 ## 2.1
+### 2.1.3
+* Fixed list limit bug
+
 ### 2.1.2
 * **New APIs**
     * Added getColor, setColor & getColorList
