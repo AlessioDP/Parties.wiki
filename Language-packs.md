@@ -16,6 +16,6 @@ You can make a Pull Request with your changes here on GitHub, else you can send 
 |---|---|---|---|---|
 |<b>Italian</b>|1.7.X|~|AlessioDP|[Download](../tree/master/locales/messages_it.yml)|
 |<b>German</b>|1.7.X|~|Sandukhan|[Download](../tree/master/locales/messages_de.yml)|
-|<b>Spanish</b>|1.6.6|~|zuhir|[Download](../tree/master/locales/messages_es.yml)|
+|<b>Spanish</b>|2.1.3|~|Ant4rez|[Download](../tree/master/locales/messages_es.yml)|
 |<b>Turkish</b>|1.5.18|MC 1.10 or +|Goiaingeruaren|[Download](../tree/master/locales/messages_tr.yml)|
 |<b>Russian</b>|1.5.18|~|weimc.ru|[Download](../tree/master/locales/messages_ru.yml)|
