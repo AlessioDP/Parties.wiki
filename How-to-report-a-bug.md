@@ -10,12 +10,15 @@ _Perfect_, you need to know that I need to be able to replicate that bug, for th
 
 ## Enable the debug log
 Nothing hard, you just need to replace these options inside your configuration file!<br>
-Go into your `config.yml` at the line `50`, where log options starts, and edit these like that:
+Go into your `config.yml` at the line `60`, where log options starts, and edit these like that:
 ```yaml
-log:
-    enable: true
+log-storage-type: yaml
+...
+log-settings:
     format: "%date% [%time%] (%level%) {%position%} %message%"
-    mode: 3
+    chat: true
+    print-console: true
+    log-level: 3
 ```
 
 After doing that, be sure you are collecting the log output (Default output: log.txt).
