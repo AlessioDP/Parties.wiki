@@ -12,6 +12,18 @@
 ***
 
 ## 2.1
+### 2.1.6
+* Fixed updater scheduling
+* Fixed updater async
+
+### 2.1.5
+* Fixed rank command error on offline/non-existent players
+
+### 2.1.4
+* Fixed home command
+* Fixed null players in members and info commands
+* Fixed log to file
+
 ### 2.1.3
 * Fixed list limit bug
 
